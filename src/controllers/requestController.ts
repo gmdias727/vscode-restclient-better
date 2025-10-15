@@ -32,7 +32,10 @@ export class RequestController {
 
     @trace('Request')
     public async run(range: Range) {
+        // console.log('chegou na function run aaaa');
         const editor = window.activeTextEditor;
+        // console.log('editor', editor);
+        // console.log('typeof editor', typeof editor);
         const document = getCurrentTextDocument();
         if (!editor || !document) {
             return;
